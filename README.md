@@ -126,8 +126,6 @@ convergent le plus efficacement.
 
 ## Pistes d'amélioration
 
-- Factoriser le code commun aux deux solveurs (classe `GraphColoring`, utilitaire
-  de journalisation `TeeBuf`) dans un en-tête partagé.
 - Exporter les résultats (couleurs, temps) sous forme de tableau exploitable pour
   générer automatiquement des graphiques de comparaison.
 - Étendre la comparaison exacte/approchée sur l'ensemble des instances denses.
