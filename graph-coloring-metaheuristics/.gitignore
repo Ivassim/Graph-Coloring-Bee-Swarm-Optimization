@@ -1,0 +1,16 @@
+# Binaires compilés
+bin/
+*.exe
+*.o
+*.out
+
+# Logs et sorties générées à l'exécution
+*.log
+timings.csv
+timingBso.csv
+gridbso.csv
+output.csv
+
+# Éditeurs
+.vscode/
+.idea/
